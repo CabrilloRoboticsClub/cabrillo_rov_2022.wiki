@@ -2,6 +2,7 @@
 
 this is the procedure checklist for doing an rov demo
 
+
 ## parts list
 
 - [] rov
@@ -16,6 +17,7 @@ this is the procedure checklist for doing an rov demo
   - [] laptop power supply
 - [] 2x 10ft ethernet cables.
 - [] xbox 360 controller
+
 
 ## setup procedure
 
@@ -37,6 +39,7 @@ this is the procedure checklist for doing an rov demo
   - [] xbox360 controller plugged into laptop
   - [] controller laptop ethernet plugged into controller laptop
   - [] cables managed so laptop can be pulled down to controller table
+
 
 ## demo procedure
 
