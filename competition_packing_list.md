@@ -28,9 +28,9 @@ ready to slap on the robot in less than 5 minutes to fix it
 - [ ] controller boot drive 1
 - [X] ~~controller boot drive 2~~ CabrilloRobotics-2 is now installed in debug computer (macbook)
 - [ ] controller boot drive 3
-- [ ] ciaran's 2nd dell power supply
-- [ ] ciaran's raspberry pi 4 2gb
-- [ ] ciaran's 32gb micro sd card
+- [X] ciaran's 2nd dell power supply
+- [X] ciaran's raspberry pi 4 2gb
+- [X] ciaran's 32gb micro sd card
 - [ ] ciaran's 2nd spare 32gb micro sd card
 - [x] 4x t200 ccw props
 - [x] 1x box holding strap
@@ -156,6 +156,7 @@ tools for working on the robot
 - [X] blue eclipse wire strippers
 - [X] flite test philips 1 screwdriver
 - [X] knockoff leatherman tool
+- [X] metric allen keys
 
 
 ### Ciaran makita bag
