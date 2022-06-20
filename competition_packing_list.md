@@ -100,7 +100,6 @@ parts for building spares but not direct bolt on spares
 
 ### Isaac Pellican Case
 
-- [ ]
 - [X] 1x penetrator hole plug
 - [X] 1x penetrator pressure valve
 - [X] 4x 10mm penetrator
