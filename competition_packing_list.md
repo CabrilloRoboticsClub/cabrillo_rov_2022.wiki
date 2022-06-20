@@ -157,6 +157,7 @@ tools for working on the robot
 - [X] flite test philips 1 screwdriver
 - [X] knockoff leatherman tool
 - [X] metric allen keys
+- [ ] needle nose pliers
 
 
 ### Ciaran makita bag
