@@ -26,7 +26,7 @@ ready to slap on the robot in less than 5 minutes to fix it
 ### Ciaran Clear Tub
 
 - [ ] controller boot drive 1
-- [ ] controller boot drive 2
+- [X] ~~controller boot drive 2~~ CabrilloRobotics-2 is now installed in debug computer (macbook)
 - [ ] controller boot drive 3
 - [ ] ciaran's 2nd dell power supply
 - [ ] ciaran's raspberry pi 4 2gb
