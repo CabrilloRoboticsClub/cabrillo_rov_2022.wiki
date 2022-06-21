@@ -91,6 +91,7 @@ parts for building spares but not direct bolt on spares
 - [X] conformal coating
 - [X] marine grease
 - [X] hot glue sticks
+- [ ] thermal paste (FORGOT THIS)
 
 ### Ciaran Milwaukee packout 
 
@@ -163,6 +164,7 @@ tools for working on the robot
 - [X] makita impact driver with battery
 - [X] makita work light with battery
 - [ ] makita battery charger (FORGOT THIS)
+- [ ] tape measure (FORGOT THIS)
 
 ### Ciaran Tool Belt
 
