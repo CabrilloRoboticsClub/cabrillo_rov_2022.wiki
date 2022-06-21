@@ -5,17 +5,17 @@ make sure this stuff comes with us to the competition
 
 ## ROBOT (with ciaran)
 
-- [ ] fully assembled rov
-- [ ] tether on spool
-- [ ] Router (linksys EA8300 running OpenWRT)
-    - [ ] router power supply
-- [ ] Controller laptop (dell lattitude e6440)
-    - [ ] laptop power supply (dell 65w large barrel)
-    - [ ] xbox360 controller
-- [ ] 3x ethernet cables
-- [ ] diag laptop (macbook pro 2012 13in)
-    - [ ] diag laptop charger (apple 65w magsafe 1 power supply)
-- [ ] power supply for practice runs
+- [X] fully assembled rov
+- [X] tether on spool
+- [X] Router (linksys EA8300 running OpenWRT)
+    - [X] router power supply
+- [X] Controller laptop (dell lattitude e6440)
+    - [X] laptop power supply (dell 65w large barrel)
+    - [X] xbox360 controller
+- [X] 3x ethernet cables
+- [X] diag laptop (macbook pro 2012 13in)
+    - [X] diag laptop charger (apple 65w magsafe 1 power supply)
+- [X] power supply for practice runs
 
 
 ## ROBOT SPARES
@@ -25,13 +25,13 @@ ready to slap on the robot in less than 5 minutes to fix it
 
 ### Ciaran Clear Tub
 
-- [ ] controller boot drive 1
+- [X] controller boot drive 1 (have it but need to update software)
 - [X] ~~controller boot drive 2~~ CabrilloRobotics-2 is now installed in debug computer (macbook)
-- [ ] controller boot drive 3
+- [X] controller boot drive 3 (have it but need to update software)
 - [X] ciaran's 2nd dell power supply
 - [X] ciaran's raspberry pi 4 2gb
 - [X] ciaran's 32gb micro sd card
-- [ ] ciaran's 2nd spare 32gb micro sd card
+- [X] ciaran's 2nd spare 32gb micro sd card (unopened spare)
 - [x] 4x t200 ccw props
 - [x] 1x box holding strap
 - [x] bag of ballast weights
@@ -157,16 +157,12 @@ tools for working on the robot
 - [X] flite test philips 1 screwdriver
 - [X] knockoff leatherman tool
 - [X] metric allen keys
-- [ ] needle nose pliers
-
-
-### Ciaran makita bag
-
-- [ ] dewalt drill bit kit
-- [ ] makita drill with battery
-- [ ] makita impact driver with battery
-- [ ] makita work light with battery
-- [ ] makita battery charger
+- [ ] needle nose pliers (FORGOT THIS)
+- [X] dewalt drill bit kit
+- [X] makita drill with battery
+- [X] makita impact driver with battery
+- [X] makita work light with battery
+- [ ] makita battery charger (FORGOT THIS)
 
 ### Ciaran Tool Belt
 
